@@ -1,0 +1,38 @@
+RESTAURANT NAME: Spice Garden Restaurant
+
+LOCATION: Vijayawada, Andhra Pradesh
+
+OPENING HOURS:
+Monday to Sunday
+11:00 AM to 10:00 PM
+
+MENU:
+
+STARTERS:
+Veg Manchuria - Rs. 120
+Paneer Tikka - Rs. 180
+Chicken 65 - Rs. 200
+
+MAIN COURSE:
+Veg Fried Rice - Rs. 150
+Chicken Biryani - Rs. 220
+Paneer Biryani - Rs. 190
+Chicken Curry - Rs. 240
+
+BEVERAGES:
+Fresh Lime Soda - Rs. 50
+Cold Coffee - Rs. 90
+
+FACILITIES:
+Dine-in
+Takeaway
+
+BOOKING:
+Customers can submit table booking requests.
+Restaurant staff must confirm availability.
+
+DELIVERY:
+Delivery availability must be confirmed by restaurant staff.
+
+CONTACT:
+Customers can submit enquiries through this chatbot.
